@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wallop</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1>Wallop</h1>
+        <p>YouTube background</p>
+      </div>
+      <label class="toggle" title="Enable custom background">
+        <input type="checkbox" id="enabled" />
+        <span class="toggle-track"></span>
+      </label>
+    </header>
+
+    <section class="picker-card">
+      <label class="swatch-wrap" for="color">
+        <input type="color" id="color" value="#0f0f0f" />
+        <span class="swatch-ring"></span>
+      </label>
+      <div class="hex-wrap">
+        <label for="hex">Hex color</label>
+        <input type="text" id="hex" value="#0f0f0f" maxlength="7" spellcheck="false" />
+      </div>
+    </section>
+
+    <section>
+      <p class="section-label">Presets</p>
+      <div class="presets" id="presets"></div>
+    </section>
+
+    <button type="button" id="reset" class="reset">Reset to YouTube default</button>
+    <p class="hint">Open or refresh YouTube to see the color. Changes apply instantly on an open tab.</p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
